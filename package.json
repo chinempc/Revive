@@ -1,6 +1,5 @@
 {
   "name": "Revive",
-  "homepage": "https://chinempc.github.io/Revive",
   "private": true,
   "version": "0.0.0",
   "type": "module",
@@ -10,8 +9,6 @@
     "build:dev": "vite build --mode development",
     "lint": "eslint .",
     "preview": "vite preview",
-    "predeploy": "npm run build",
-    "deploy": "gh-pages -d dist"
   },
   "dependencies": {
     "@hookform/resolvers": "^3.10.0",
