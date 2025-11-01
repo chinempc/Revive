@@ -8,84 +8,90 @@ All colors MUST be HSL.
 
 @layer base {
   :root {
-    --background: 0 0% 100%;
-    --foreground: 280 60% 15%;
+    --background: 40 25% 97%;
+    --foreground: 95 30% 20%;
 
     --card: 0 0% 100%;
-    --card-foreground: 280 60% 15%;
+    --card-foreground: 95 30% 20%;
 
     --popover: 0 0% 100%;
-    --popover-foreground: 280 60% 15%;
+    --popover-foreground: 95 30% 20%;
 
-    --primary: 280 85% 65%;
+    --primary: 95 55% 35%;
     --primary-foreground: 0 0% 100%;
 
-    --secondary: 330 100% 55%;
-    --secondary-foreground: 0 0% 100%;
+    --secondary: 85 70% 55%;
+    --secondary-foreground: 95 30% 20%;
 
-    --muted: 280 30% 95%;
-    --muted-foreground: 280 20% 45%;
+    --muted: 40 15% 92%;
+    --muted-foreground: 95 15% 45%;
 
-    --accent: 320 90% 50%;
+    --accent: 20 80% 65%;
     --accent-foreground: 0 0% 100%;
 
     --destructive: 0 84.2% 60.2%;
     --destructive-foreground: 0 0% 100%;
 
-    --border: 280 25% 90%;
-    --input: 280 25% 90%;
-    --ring: 280 85% 65%;
+    --border: 40 20% 88%;
+    --input: 40 20% 90%;
+    --ring: 95 55% 35%;
 
     --radius: 0.75rem;
-    
-    /* Custom wellness gradient tokens */
-    --gradient-primary: linear-gradient(135deg, hsl(280 85% 75%) 0%, hsl(260 75% 70%) 100%);
-    --gradient-hero: linear-gradient(135deg, hsl(270 80% 70%) 0%, hsl(280 70% 75%) 50%, hsl(290 60% 80%) 100%);
-    --gradient-accent: linear-gradient(135deg, hsl(330 100% 65%) 0%, hsl(320 90% 55%) 100%);
-    
-    /* Shadows */
-    --shadow-soft: 0 4px 20px hsl(280 50% 80% / 0.3);
-    --shadow-bold: 0 10px 40px hsl(280 60% 60% / 0.4);
-    
-    /* Transitions */
+
+    --sidebar-background: 0 0% 98%;
+    --sidebar-foreground: 95 30% 20%;
+    --sidebar-primary: 95 55% 35%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 40 15% 95%;
+    --sidebar-accent-foreground: 95 30% 20%;
+    --sidebar-border: 40 20% 88%;
+    --sidebar-ring: 95 55% 35%;
+
+    /* Custom design tokens */
+    --gradient-hero: linear-gradient(135deg, hsl(95, 55%, 35%) 0%, hsl(85, 70%, 45%) 100%);
+    --gradient-accent: linear-gradient(135deg, hsl(20, 80%, 65%) 0%, hsl(30, 75%, 60%) 100%);
+    --shadow-soft: 0 4px 20px -4px hsl(95 55% 35% / 0.15);
+    --shadow-glow: 0 0 30px hsl(85 70% 55% / 0.2);
     --transition-smooth: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
   }
 
   .dark {
-    --background: 280 60% 8%;
-    --foreground: 0 0% 98%;
+    --background: 95 25% 10%;
+    --foreground: 40 25% 95%;
 
-    --card: 280 50% 12%;
-    --card-foreground: 0 0% 98%;
+    --card: 95 20% 15%;
+    --card-foreground: 40 25% 95%;
 
-    --popover: 280 50% 12%;
-    --popover-foreground: 0 0% 98%;
+    --popover: 95 20% 15%;
+    --popover-foreground: 40 25% 95%;
 
-    --primary: 280 85% 65%;
-    --primary-foreground: 0 0% 100%;
+    --primary: 85 70% 55%;
+    --primary-foreground: 95 30% 20%;
 
-    --secondary: 330 100% 55%;
-    --secondary-foreground: 0 0% 100%;
+    --secondary: 95 35% 25%;
+    --secondary-foreground: 40 25% 95%;
 
-    --muted: 280 40% 20%;
-    --muted-foreground: 280 20% 65%;
+    --muted: 95 20% 20%;
+    --muted-foreground: 95 15% 60%;
 
-    --accent: 320 90% 50%;
+    --accent: 20 80% 65%;
     --accent-foreground: 0 0% 100%;
 
     --destructive: 0 62.8% 30.6%;
     --destructive-foreground: 0 0% 100%;
 
-    --border: 280 40% 25%;
-    --input: 280 40% 25%;
-    --ring: 280 85% 65%;
+    --border: 95 20% 20%;
+    --input: 95 20% 20%;
+    --ring: 85 70% 55%;
     
-    --gradient-primary: linear-gradient(135deg, hsl(280 70% 45%) 0%, hsl(260 60% 40%) 100%);
-    --gradient-hero: linear-gradient(135deg, hsl(270 65% 40%) 0%, hsl(280 55% 45%) 50%, hsl(290 45% 50%) 100%);
-    --gradient-accent: linear-gradient(135deg, hsl(330 85% 45%) 0%, hsl(320 75% 40%) 100%);
-    
-    --shadow-soft: 0 4px 20px hsl(280 50% 10% / 0.5);
-    --shadow-bold: 0 10px 40px hsl(280 60% 10% / 0.6);
+    --sidebar-background: 95 25% 10%;
+    --sidebar-foreground: 40 25% 95%;
+    --sidebar-primary: 85 70% 55%;
+    --sidebar-primary-foreground: 95 30% 20%;
+    --sidebar-accent: 95 20% 18%;
+    --sidebar-accent-foreground: 40 25% 95%;
+    --sidebar-border: 95 20% 20%;
+    --sidebar-ring: 85 70% 55%;
   }
 }
 

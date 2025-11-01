@@ -1,91 +1,126 @@
-import Navigation from "@/components/Navigation";
+import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 
 const TermsOfService = () => {
-  const sections = [
-    {
-      title: "Acceptance of Terms",
-      content: "By accessing or using REVIVE Wellness Clinic's services, you agree to be bound by these Terms of Service and all applicable laws and regulations. If you do not agree with any of these terms, you are prohibited from using our services.",
-    },
-    {
-      title: "Medical Disclaimer",
-      content: "The information and services provided by REVIVE Wellness Clinic are for general informational and educational purposes only. They are not intended to be a substitute for professional medical advice, diagnosis, or treatment. Always seek the advice of your physician or other qualified health provider with any questions you may have regarding a medical condition.",
-    },
-    {
-      title: "Patient Responsibilities",
-      content: "As a patient, you are responsible for providing accurate and complete information about your health history, current medications, and any other relevant medical information. You agree to follow the treatment plans prescribed by our healthcare providers and to attend scheduled appointments or provide adequate notice of cancellation.",
-    },
-    {
-      title: "Appointments and Cancellations",
-      content: "We require at least 24 hours notice for appointment cancellations or rescheduling. Failure to provide adequate notice or missing an appointment without notification may result in a cancellation fee. We reserve the right to refuse service to patients who repeatedly miss appointments without notice.",
-    },
-    {
-      title: "Payment and Billing",
-      content: "Payment is due at the time of service unless other arrangements have been made in advance. We accept various forms of payment including cash, credit cards, and health savings accounts. You are responsible for understanding your insurance coverage and any out-of-pocket costs associated with your treatment.",
-    },
-    {
-      title: "Confidentiality and Privacy",
-      content: "We are committed to protecting your privacy in accordance with HIPAA regulations and our Privacy Policy. Your health information will only be shared with your consent or as required by law. Please review our Privacy Policy for more detailed information about how we handle your data.",
-    },
-    {
-      title: "Intellectual Property",
-      content: "All content on our website, including text, graphics, logos, images, and software, is the property of REVIVE Wellness Clinic and is protected by copyright and other intellectual property laws. You may not reproduce, distribute, or create derivative works from our content without express written permission.",
-    },
-    {
-      title: "Limitation of Liability",
-      content: "REVIVE Wellness Clinic and its healthcare providers shall not be liable for any indirect, incidental, special, consequential, or punitive damages arising out of or related to your use of our services. Our liability is limited to the amount you paid for the specific service in question.",
-    },
-    {
-      title: "Governing Law",
-      content: "These Terms of Service shall be governed by and construed in accordance with the laws of the state in which our clinic is located, without regard to its conflict of law provisions. Any disputes arising from these terms shall be resolved in the courts of that jurisdiction.",
-    },
-    {
-      title: "Changes to Terms",
-      content: "We reserve the right to modify these Terms of Service at any time. We will notify you of any material changes by posting the new terms on our website and updating the effective date. Your continued use of our services after such changes constitutes acceptance of the modified terms.",
-    },
-    {
-      title: "Contact Information",
-      content: "If you have any questions about these Terms of Service, please contact us at: legal@revivewellness.com or call (555) 123-4567.",
-    },
-  ];
-
   return (
-    <div className="min-h-screen">
-      <Navigation />
-      <main>
-        {/* Hero Section */}
-        <section className="py-20 bg-gradient-primary">
-          <div className="container mx-auto px-4 sm:px-6 lg:px-8">
-            <div className="text-center text-white">
-              <h1 className="text-4xl sm:text-5xl lg:text-6xl font-bold mb-6">
-                Terms of Service
-              </h1>
-              <p className="text-xl sm:text-2xl max-w-3xl mx-auto opacity-90">
-                Last Updated: October 6, 2025
-              </p>
-            </div>
-          </div>
-        </section>
+    <div className="min-h-screen flex flex-col">
+      <Header />
+      <main className="flex-1 pt-20">
+        <div className="container mx-auto px-4 py-16 max-w-4xl">
+          <h1 className="text-4xl md:text-5xl font-bold mb-8">Terms of Service</h1>
+          <p className="text-muted-foreground mb-8">Last Updated: October 17, 2025</p>
 
-        {/* Content Section */}
-        <section className="py-20 bg-background">
-          <div className="container mx-auto px-4 sm:px-6 lg:px-8 max-w-4xl">
-            <div className="prose prose-lg max-w-none">
-              <p className="text-lg text-muted-foreground mb-12">
-                Welcome to REVIVE Wellness Clinic. These Terms of Service govern your use of our services and website. By using our services, you acknowledge that you have read, understood, and agree to be bound by these terms.
-              </p>
+          <div className="prose prose-lg max-w-none">
+            <h2 className="text-2xl font-bold mt-8 mb-4">Agreement to Terms</h2>
+            <p className="mb-6">
+              By accessing and using the services of Spring Life Health & Wellness ("we," "our," or "us"), you agree to be bound by these Terms of Service. If you do not agree to these terms, please do not use our services or website.
+            </p>
 
-              <div className="space-y-12">
-                {sections.map((section, index) => (
-                  <div key={index}>
-                    <h2 className="text-2xl font-bold mb-4">{section.title}</h2>
-                    <p className="text-muted-foreground leading-relaxed">{section.content}</p>
-                  </div>
-                ))}
-              </div>
-            </div>
+            <h2 className="text-2xl font-bold mt-8 mb-4">Healthcare Services</h2>
+            <h3 className="text-xl font-semibold mt-6 mb-3">Professional Relationship</h3>
+            <p className="mb-6">
+              Our healthcare services create a professional relationship between you and our licensed healthcare providers. This relationship is subject to applicable healthcare laws, regulations, and professional standards of care.
+            </p>
+
+            <h3 className="text-xl font-semibold mt-6 mb-3">Scope of Services</h3>
+            <p className="mb-4">We provide the following healthcare services:</p>
+            <ul className="list-disc pl-6 mb-6">
+              <li>Medical weight loss programs</li>
+              <li>Nutrition counseling</li>
+              <li>Medication management and refills</li>
+              <li>Health physicals and preventive care</li>
+              <li>STD testing and treatment</li>
+              <li>IV hydration therapy</li>
+            </ul>
+
+            <h2 className="text-2xl font-bold mt-8 mb-4">Patient Responsibilities</h2>
+            <p className="mb-4">As a patient, you agree to:</p>
+            <ul className="list-disc pl-6 mb-6">
+              <li>Provide accurate and complete health information</li>
+              <li>Inform us of any changes to your medical history or current medications</li>
+              <li>Follow treatment plans as prescribed by your healthcare provider</li>
+              <li>Keep scheduled appointments or provide adequate notice of cancellation</li>
+              <li>Pay for services rendered according to our payment policies</li>
+              <li>Treat our staff and facilities with respect</li>
+            </ul>
+
+            <h2 className="text-2xl font-bold mt-8 mb-4">Appointments and Cancellations</h2>
+            <h3 className="text-xl font-semibold mt-6 mb-3">Scheduling</h3>
+            <p className="mb-6">
+              Appointments can be scheduled through our website, by phone, or in person. We will make reasonable efforts to accommodate your preferred appointment time, subject to provider availability.
+            </p>
+
+            <h3 className="text-xl font-semibold mt-6 mb-3">Cancellation Policy</h3>
+            <p className="mb-6">
+              We require at least 24 hours notice for appointment cancellations or rescheduling. Late cancellations or no-shows may result in a cancellation fee. Repeated missed appointments may result in discharge from our practice.
+            </p>
+
+            <h2 className="text-2xl font-bold mt-8 mb-4">Payment Terms</h2>
+            <h3 className="text-xl font-semibold mt-6 mb-3">Fees and Payment</h3>
+            <p className="mb-6">
+              Payment is due at the time of service unless other arrangements have been made. We accept cash, credit cards, debit cards, and most insurance plans. You are responsible for any amounts not covered by your insurance.
+            </p>
+
+            <h3 className="text-xl font-semibold mt-6 mb-3">Insurance</h3>
+            <p className="mb-6">
+              If you have insurance coverage, we will bill your insurance company as a courtesy. However, you are ultimately responsible for payment of all charges. You must provide current insurance information and notify us of any changes to your coverage.
+            </p>
+
+            <h2 className="text-2xl font-bold mt-8 mb-4">Privacy and Confidentiality</h2>
+            <p className="mb-6">
+              We are committed to protecting your privacy and maintaining the confidentiality of your health information. Our privacy practices are detailed in our Privacy Policy and HIPAA Notice of Privacy Practices, which are incorporated into these Terms of Service.
+            </p>
+
+            <h2 className="text-2xl font-bold mt-8 mb-4">Medical Records</h2>
+            <p className="mb-6">
+              You have the right to access your medical records in accordance with applicable law. Requests for medical records must be submitted in writing. We may charge reasonable fees for copying and transmitting records as permitted by law.
+            </p>
+
+            <h2 className="text-2xl font-bold mt-8 mb-4">Telehealth Services</h2>
+            <p className="mb-6">
+              When applicable, we may offer telehealth services. By using telehealth services, you acknowledge that you understand the limitations of remote healthcare delivery and consent to receive care through electronic means.
+            </p>
+
+            <h2 className="text-2xl font-bold mt-8 mb-4">Limitation of Liability</h2>
+            <p className="mb-6">
+              Our healthcare providers will exercise reasonable care and professional judgment in providing services. However, we cannot guarantee specific results or outcomes. To the fullest extent permitted by law, we are not liable for any indirect, incidental, or consequential damages arising from the use of our services.
+            </p>
+
+            <h2 className="text-2xl font-bold mt-8 mb-4">Emergency Services</h2>
+            <p className="mb-6">
+              Our services are not intended for medical emergencies. In the event of a medical emergency, call 911 or go to the nearest emergency room immediately. Do not delay seeking emergency medical care because of any information or services provided by us.
+            </p>
+
+            <h2 className="text-2xl font-bold mt-8 mb-4">Intellectual Property</h2>
+            <p className="mb-6">
+              All content on our website, including text, graphics, logos, images, and software, is the property of Spring Life Health & Wellness or our content suppliers and is protected by copyright and other intellectual property laws. You may not reproduce, modify, or distribute any content without our written permission.
+            </p>
+
+            <h2 className="text-2xl font-bold mt-8 mb-4">Termination</h2>
+            <p className="mb-6">
+              We reserve the right to terminate our professional relationship with any patient who violates these Terms of Service, fails to comply with treatment plans, engages in abusive behavior toward staff, or for other reasonable cause. You may terminate the relationship at any time by providing written notice.
+            </p>
+
+            <h2 className="text-2xl font-bold mt-8 mb-4">Governing Law</h2>
+            <p className="mb-6">
+              These Terms of Service are governed by the laws of the state in which our practice is located, without regard to conflict of law provisions. Any disputes arising from these terms or our services shall be resolved in the appropriate courts of that jurisdiction.
+            </p>
+
+            <h2 className="text-2xl font-bold mt-8 mb-4">Changes to Terms</h2>
+            <p className="mb-6">
+              We reserve the right to modify these Terms of Service at any time. We will notify you of any material changes by posting the updated terms on our website. Your continued use of our services after such changes constitutes your acceptance of the new terms.
+            </p>
+
+            <h2 className="text-2xl font-bold mt-8 mb-4">Contact Information</h2>
+            <p className="mb-4">
+              If you have questions about these Terms of Service, please contact us:
+            </p>
+            <p className="mb-2"><strong>Spring Life Health & Wellness</strong></p>
+            <p className="mb-2">Email: springlifehealthwellness@gmail.com</p>
+            <p className="mb-2">Phone: (510) 279-0125</p>
+            <p>Address: 400 29th street suite 308 Oakland, CA 94609</p>
           </div>
-        </section>
+        </div>
       </main>
       <Footer />
     </div>

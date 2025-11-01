@@ -1,51 +1,41 @@
 import { Button } from "@/components/ui/button";
-import { Link } from "react-router-dom";
-import heroImage from "@/assets/hero-athletic-women.jpg";
+import heroImage from "@/assets/hero-wellness.jpg";
 
 const Hero = () => {
   return (
-    <section className="relative min-h-screen flex items-center justify-center overflow-hidden">
-      {/* Background Gradient */}
-      <div className="absolute inset-0 bg-gradient-hero" />
-      
-      {/* Hero Image Overlay */}
-      <div className="absolute inset-0 opacity-30">
-        <img 
-          src={heroImage} 
-          alt="Three fit athletic women in gym attire representing wellness and fitness" 
+    <section className="relative min-h-screen flex items-center justify-center overflow-hidden pt-20">
+      {/* Background Image */}
+      <div className="absolute inset-0 z-0">
+        <img
+          src={heroImage}
+          alt="Spring Life Health & Wellness Clinic"
           className="w-full h-full object-cover"
         />
+        <div className="absolute inset-0 bg-gradient-to-r from-background/95 via-background/80 to-background/60" />
       </div>
 
       {/* Content */}
-      <div className="relative z-10 container mx-auto px-4 sm:px-6 lg:px-8 py-20 text-center">
-        <div className="max-w-4xl mx-auto space-y-8 animate-fade-in">
-          <h1 className="text-5xl sm:text-6xl lg:text-7xl font-bold text-white leading-tight">
-            Your Journey, <br />
-            <span className="text-white/90">YOUR WAY.</span>
+      <div className="container mx-auto px-4 z-10">
+        <div className="max-w-3xl animate-fade-in-up">
+          <h1 className="text-5xl md:text-7xl font-bold mb-6 leading-tight">
+            Your Journey,{" "}
+            <span className="text-primary">
+              Your Way
+            </span>
           </h1>
-          
-          <p className="text-xl sm:text-2xl lg:text-3xl text-white/95 font-medium">
-            Experience Personalized Wellness at REVIVE
+          <p className="text-xl md:text-2xl mb-8 text-muted-foreground">
+            Experience personalized wellness at Spring Life. Transform your health with comprehensive care, proven results, and support every step of the way.
           </p>
-
-          <p className="text-lg text-white/80 max-w-2xl mx-auto">
-            Transform your life with our comprehensive weight loss and wellness programs. 
-            Personalized care, proven results, and support every step of the way.
-          </p>
-
-          <div className="flex justify-center items-center pt-6">
-            <Link to="/book-appointment">
-              <Button variant="hero" size="lg" className="text-lg px-8 py-6 h-auto">
-                Book an Appointment
-              </Button>
-            </Link>
+          <div className="flex flex-col sm:flex-row gap-4">
+            <Button variant="hero" size="lg" className="text-lg" asChild>
+              <a href="/book-appointment">Book Your Appointment</a>
+            </Button>
+            <Button variant="outline" size="lg" className="text-lg" asChild>
+              <a href="#services">Learn More</a>
+            </Button>
           </div>
         </div>
       </div>
-
-      {/* Bottom Fade */}
-      <div className="absolute bottom-0 left-0 right-0 h-24 bg-gradient-to-t from-background to-transparent" />
     </section>
   );
 };

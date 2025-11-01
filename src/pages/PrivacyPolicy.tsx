@@ -1,87 +1,109 @@
-import Navigation from "@/components/Navigation";
+import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 
 const PrivacyPolicy = () => {
-  const sections = [
-    {
-      title: "Information We Collect",
-      content: "We collect information you provide directly to us, such as when you create an account, schedule an appointment, or communicate with us. This may include your name, email address, phone number, medical history, and other health-related information necessary to provide our services.",
-    },
-    {
-      title: "How We Use Your Information",
-      content: "We use the information we collect to provide, maintain, and improve our services, to communicate with you about appointments and treatments, to process payments, and to comply with legal obligations. We may also use your information to send you updates about our services, but you can opt out of marketing communications at any time.",
-    },
-    {
-      title: "Information Sharing and Disclosure",
-      content: "We do not sell your personal information. We may share your information with service providers who assist us in operating our business, with your healthcare providers as necessary for your treatment, or when required by law. All third parties are bound by confidentiality obligations.",
-    },
-    {
-      title: "HIPAA Compliance",
-      content: "As a healthcare provider, we comply with the Health Insurance Portability and Accountability Act (HIPAA). Your protected health information is handled in accordance with HIPAA regulations, and we maintain appropriate safeguards to protect the privacy and security of your health information.",
-    },
-    {
-      title: "Data Security",
-      content: "We implement appropriate technical and organizational measures to protect your personal information against unauthorized access, alteration, disclosure, or destruction. However, no method of transmission over the internet is 100% secure, and we cannot guarantee absolute security.",
-    },
-    {
-      title: "Your Rights and Choices",
-      content: "You have the right to access, correct, or delete your personal information. You may also request a copy of your health records or request restrictions on how we use your information. To exercise these rights, please contact us using the information provided below.",
-    },
-    {
-      title: "Cookies and Tracking Technologies",
-      content: "We use cookies and similar technologies to improve your experience on our website, analyze usage patterns, and deliver personalized content. You can control cookie settings through your browser preferences.",
-    },
-    {
-      title: "Children's Privacy",
-      content: "Our services are not directed to individuals under the age of 18. We do not knowingly collect personal information from children without parental consent. If you believe we have collected information from a child, please contact us immediately.",
-    },
-    {
-      title: "Changes to This Policy",
-      content: "We may update this privacy policy from time to time. We will notify you of any material changes by posting the new policy on this page and updating the effective date. Your continued use of our services after such changes constitutes acceptance of the updated policy.",
-    },
-    {
-      title: "Contact Us",
-      content: "If you have questions about this privacy policy or our privacy practices, please contact us at: privacy@revivewellness.com or call (555) 123-4567.",
-    },
-  ];
-
   return (
-    <div className="min-h-screen">
-      <Navigation />
-      <main>
-        {/* Hero Section */}
-        <section className="py-20 bg-gradient-primary">
-          <div className="container mx-auto px-4 sm:px-6 lg:px-8">
-            <div className="text-center text-white">
-              <h1 className="text-4xl sm:text-5xl lg:text-6xl font-bold mb-6">
-                Privacy Policy
-              </h1>
-              <p className="text-xl sm:text-2xl max-w-3xl mx-auto opacity-90">
-                Last Updated: October 6, 2025
-              </p>
-            </div>
-          </div>
-        </section>
+    <div className="min-h-screen flex flex-col">
+      <Header />
+      <main className="flex-1 pt-20">
+        <div className="container mx-auto px-4 py-16 max-w-4xl">
+          <h1 className="text-4xl md:text-5xl font-bold mb-8">Privacy Policy</h1>
+          <p className="text-muted-foreground mb-8">Last Updated: October 17, 2025</p>
 
-        {/* Content Section */}
-        <section className="py-20 bg-background">
-          <div className="container mx-auto px-4 sm:px-6 lg:px-8 max-w-4xl">
-            <div className="prose prose-lg max-w-none">
-              <p className="text-lg text-muted-foreground mb-12">
-                At REVIVE Wellness Clinic, we are committed to protecting your privacy and ensuring the security of your personal and health information. This Privacy Policy explains how we collect, use, disclose, and safeguard your information when you use our services or visit our website.
-              </p>
+          <div className="prose prose-lg max-w-none">
+            <h2 className="text-2xl font-bold mt-8 mb-4">Introduction</h2>
+            <p className="mb-6">
+              Spring Life Health & Wellness ("we," "our," or "us") is committed to protecting your privacy. This Privacy Policy explains how we collect, use, disclose, and safeguard your information when you visit our website and use our services.
+            </p>
 
-              <div className="space-y-12">
-                {sections.map((section, index) => (
-                  <div key={index}>
-                    <h2 className="text-2xl font-bold mb-4">{section.title}</h2>
-                    <p className="text-muted-foreground leading-relaxed">{section.content}</p>
-                  </div>
-                ))}
-              </div>
-            </div>
+            <h2 className="text-2xl font-bold mt-8 mb-4">Information We Collect</h2>
+            <h3 className="text-xl font-semibold mt-6 mb-3">Personal Information</h3>
+            <p className="mb-4">We collect personal information that you voluntarily provide to us, including:</p>
+            <ul className="list-disc pl-6 mb-6">
+              <li>Name, email address, phone number, and mailing address</li>
+              <li>Date of birth and demographic information</li>
+              <li>Medical history and health information</li>
+              <li>Insurance information</li>
+              <li>Payment and billing information</li>
+            </ul>
+
+            <h3 className="text-xl font-semibold mt-6 mb-3">Automatically Collected Information</h3>
+            <p className="mb-4">When you visit our website, we automatically collect certain information, including:</p>
+            <ul className="list-disc pl-6 mb-6">
+              <li>IP address and browser type</li>
+              <li>Device information and operating system</li>
+              <li>Pages visited and time spent on our site</li>
+              <li>Referring website addresses</li>
+              <li>Cookies and similar tracking technologies</li>
+            </ul>
+
+            <h2 className="text-2xl font-bold mt-8 mb-4">How We Use Your Information</h2>
+            <p className="mb-4">We use the collected information for various purposes:</p>
+            <ul className="list-disc pl-6 mb-6">
+              <li>To provide, maintain, and improve our healthcare services</li>
+              <li>To schedule appointments and send appointment reminders</li>
+              <li>To process payments and manage billing</li>
+              <li>To communicate with you about your care and treatment</li>
+              <li>To comply with legal and regulatory requirements</li>
+              <li>To improve our website and user experience</li>
+              <li>To send marketing communications (with your consent)</li>
+            </ul>
+
+            <h2 className="text-2xl font-bold mt-8 mb-4">Disclosure of Your Information</h2>
+            <p className="mb-4">We may share your information in the following circumstances:</p>
+            <ul className="list-disc pl-6 mb-6">
+              <li><strong>Healthcare Providers:</strong> With other healthcare professionals involved in your care</li>
+              <li><strong>Insurance Companies:</strong> For billing and claims processing</li>
+              <li><strong>Service Providers:</strong> With third-party vendors who assist us in operating our business</li>
+              <li><strong>Legal Requirements:</strong> When required by law or to protect rights and safety</li>
+              <li><strong>Business Transfers:</strong> In connection with mergers, acquisitions, or sale of assets</li>
+            </ul>
+
+            <h2 className="text-2xl font-bold mt-8 mb-4">Data Security</h2>
+            <p className="mb-6">
+              We implement appropriate technical and organizational security measures to protect your personal information. However, no method of transmission over the Internet or electronic storage is 100% secure. While we strive to use commercially acceptable means to protect your information, we cannot guarantee absolute security.
+            </p>
+
+            <h2 className="text-2xl font-bold mt-8 mb-4">Your Privacy Rights</h2>
+            <p className="mb-4">You have certain rights regarding your personal information:</p>
+            <ul className="list-disc pl-6 mb-6">
+              <li>Access and review your personal information</li>
+              <li>Request corrections to inaccurate information</li>
+              <li>Request deletion of your information (subject to legal requirements)</li>
+              <li>Opt-out of marketing communications</li>
+              <li>Object to certain processing activities</li>
+            </ul>
+
+            <h2 className="text-2xl font-bold mt-8 mb-4">Cookies and Tracking Technologies</h2>
+            <p className="mb-6">
+              We use cookies and similar tracking technologies to enhance your experience on our website. You can control cookie settings through your browser preferences. Note that disabling cookies may affect the functionality of our website.
+            </p>
+
+            <h2 className="text-2xl font-bold mt-8 mb-4">Third-Party Links</h2>
+            <p className="mb-6">
+              Our website may contain links to third-party websites. We are not responsible for the privacy practices of these external sites. We encourage you to read the privacy policies of any third-party sites you visit.
+            </p>
+
+            <h2 className="text-2xl font-bold mt-8 mb-4">Children's Privacy</h2>
+            <p className="mb-6">
+              Our services are not directed to individuals under the age of 18. We do not knowingly collect personal information from children. If you believe we have inadvertently collected information from a child, please contact us immediately.
+            </p>
+
+            <h2 className="text-2xl font-bold mt-8 mb-4">Changes to This Privacy Policy</h2>
+            <p className="mb-6">
+              We may update this Privacy Policy from time to time. We will notify you of any changes by posting the new Privacy Policy on this page and updating the "Last Updated" date. We encourage you to review this Privacy Policy periodically for any changes.
+            </p>
+
+            <h2 className="text-2xl font-bold mt-8 mb-4">Contact Us</h2>
+            <p className="mb-4">
+              If you have questions or concerns about this Privacy Policy or our privacy practices, please contact us:
+            </p>
+            <p className="mb-2"><strong>Spring Life Health & Wellness</strong></p>
+            <p className="mb-2">Email: springlifehealthwellness@gmail.com</p>
+            <p className="mb-2">Phone: (510) 279-0125</p>
+            <p>Address: 400 29th street suite 308 Oakland, CA 94609</p>
           </div>
-        </section>
+        </div>
       </main>
       <Footer />
     </div>

@@ -1,83 +1,57 @@
 import { Button } from "@/components/ui/button";
-import { CheckCircle2 } from "lucide-react";
+import { Check } from "lucide-react";
+import caringConsultation from "@/assets/caring.jpg";
+
+const features = [
+  "Personalized treatment plans tailored to your needs",
+  "Experienced healthcare professionals",
+  "State-of-the-art medical facilities",
+  "Compassionate, patient-centered care",
+  "Convenient appointment scheduling",
+  "Comprehensive wellness approach",
+];
 
 const About = () => {
-  const benefits = [
-    "Personalized treatment plans tailored to your needs",
-    "Medical supervision throughout your journey",
-    "Proven weight loss and wellness solutions",
-    "Ongoing support and accountability",
-    "State-of-the-art treatments and therapies",
-    "Nationwide telemedicine services available",
-  ];
-
   return (
-    <section id="about" className="py-20 bg-background">
-      <div className="container mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="grid lg:grid-cols-2 gap-12 items-center">
-          {/* Content */}
-          <div className="space-y-6">
-            <h2 className="text-4xl sm:text-5xl font-bold text-foreground">
-              Your Partner in <br />
-              <span className="bg-gradient-accent bg-clip-text text-transparent">
-                Health & Wellness
-              </span>
+    <section id="about" className="py-20">
+      <div className="container mx-auto px-4">
+        <div className="grid md:grid-cols-2 gap-12 items-center">
+          <div className="animate-fade-in">
+            <h2 className="text-4xl md:text-5xl font-bold mb-6">
+              Better Living Through <span className="text-primary">Better Health</span>
             </h2>
-            
-            <p className="text-lg text-muted-foreground">
-              At REVIVE, we're committed to providing personalized care that helps you reach 
-              and maintain your health goals. Our comprehensive approach combines medical 
-              expertise, innovative treatments, and ongoing support.
+            <p className="text-lg text-muted-foreground mb-6">
+              At Spring Life Health & Wellness, we believe in empowering you to take control of your health journey. Our team of dedicated professionals combines cutting-edge medical expertise with personalized care to help you achieve lasting wellness.
             </p>
-
-            <p className="text-lg text-muted-foreground">
-              Whether you're looking to lose weight, improve your overall wellness, or optimize 
-              your health through advanced therapies, we're here to guide you every step of the way.
+            <p className="text-lg text-muted-foreground mb-8">
+              Whether you're looking to lose weight, optimize your nutrition, or maintain your overall health, we're here to support you every step of the way with evidence-based treatments and compassionate care.
             </p>
-
-            <div className="space-y-3 pt-4">
-              {benefits.map((benefit, index) => (
+            <div className="space-y-3 mb-8">
+              {features.map((feature, index) => (
                 <div key={index} className="flex items-start gap-3">
-                  <CheckCircle2 className="h-6 w-6 text-secondary flex-shrink-0 mt-0.5" />
-                  <span className="text-foreground">{benefit}</span>
+                  <div className="flex-shrink-0 w-6 h-6 rounded-full bg-secondary/20 flex items-center justify-center mt-0.5">
+                    <Check className="w-4 h-4 text-primary" />
+                  </div>
+                  <span className="text-foreground">{feature}</span>
                 </div>
               ))}
             </div>
-
-            {/* Button for desktop - below checklist */}
-            <div className="hidden lg:flex justify-center lg:justify-start pt-4">
-              <Button variant="accent" size="lg" className="text-lg px-8 py-6 h-auto">
-                Start Your Journey
-              </Button>
-            </div>
+            <Button variant="hero" size="lg">
+              Schedule a Consultation
+            </Button>
           </div>
 
-          {/* Stats / Highlights */}
-          <div className="space-y-6">
-            {/* Button for mobile/tablet - above stats */}
-            <div className="flex lg:hidden justify-center">
-              <Button variant="accent" size="lg" className="text-lg px-8 py-6 h-auto">
-                Start Your Journey
-              </Button>
+          <div className="relative animate-fade-in-up">
+            <div className="rounded-2xl overflow-hidden shadow-2xl">
+              <img 
+                src={caringConsultation} 
+                alt="Caring healthcare provider consultation showing warm, patient-centered care"
+                className="w-full h-full object-cover"
+              />
             </div>
-            
-            <div className="grid grid-cols-2 gap-6">
-            <div className="bg-gradient-primary p-6 sm:p-8 rounded-2xl text-white shadow-soft">
-              <div className="text-4xl sm:text-5xl font-bold mb-2">1000+</div>
-              <div className="text-base sm:text-lg opacity-90">Happy Clients</div>
-            </div>
-            <div className="bg-gradient-accent p-6 sm:p-8 rounded-2xl text-white shadow-soft">
-              <div className="text-4xl sm:text-5xl font-bold mb-2">95%</div>
-              <div className="text-base sm:text-lg opacity-90">Success Rate</div>
-            </div>
-            <div className="bg-secondary p-6 sm:p-8 rounded-2xl text-white shadow-soft">
-              <div className="text-4xl sm:text-5xl font-bold mb-2">15+</div>
-              <div className="text-base sm:text-lg opacity-90">Years Experience</div>
-            </div>
-            <div className="bg-primary p-6 sm:p-8 rounded-2xl text-white shadow-soft">
-              <div className="text-4xl sm:text-5xl font-bold mb-2">50+</div>
-              <div className="text-base sm:text-lg opacity-90">Treatment Options</div>
-            </div>
+            <div className="absolute -bottom-6 -left-6 bg-card p-6 rounded-xl shadow-lg border">
+              <div className="text-4xl font-bold text-primary mb-1">5000+</div>
+              <div className="text-sm text-muted-foreground">Happy Patients</div>
             </div>
           </div>
         </div>
